@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy 18th Birthday Chhoti! 💗</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- FLOATING SCRAPBOOK DECORATIONS -->
+<div class="floating-decorations" aria-hidden="true">
+    <span>♡</span>
+    <span>✦</span>
+    <span>♡</span>
+    <span>✧</span>
+    <span>♥</span>
+    <span>✦</span>
+    <span>♡</span>
+    <span>✧</span>
+</div>
+
+
+<body>
+
+    <!-- Floating Decorations -->
+    <div class="hearts"></div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti"></canvas>
+
+
+   
+
+<!-- SCRAPBOOK MUSIC PLAYER -->
+<div class="music-control">
+    <button id="musicBtn" type="button">
+        <span class="music-icon">♫</span>
+        <span id="musicText">Play Our Music</span>
+        <span class="music-heart">♡</span>
+    </button>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+
+    
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-decoration hero-heart">♡</div>
+    <div class="hero-decoration hero-star">✦</div>
+    <div class="hero-decoration hero-sparkle">✧</div>
+    <div class="hero-decoration hero-bow">🎀</div>
+
+    <div class="welcome-card">
+
+        <div class="scrapbook-label">
+            A little surprise for you ♡
+        </div>
+
+        <p class="welcome-small">A special day calls for...</p>
+
+        <h1>Hey Chhoti! 💗</h1>
+
+        <div class="welcome-divider">✿ ───── ♡ ───── ✿</div>
+
+        <p class="welcome-message">
+            Someone has created a little world
+            filled with memories, love and surprises
+            just for you.
+        </p>
+
+        <div class="welcome-note">
+            Made with lots of love, just for you!
+        </div>
+
+        <button id="startBtn" type="button">
+            Open Your Surprise ✨
+        </button>
+
+        <p class="welcome-footer">
+            Psst... something special is waiting ♡
+        </p>
+
+    </div>
+
+</section>
+
+
+
+    <!-- BIRTHDAY SECTION -->
+    <section class="birthday" id="birthday">
+
+        <div class="birthday-sticker">🎀 Birthday Girl 🎀</div>
+
+        <h1>Happy 18th Birthday!</h1>
+
+        <h2>Chhoti 🎀</h2>
+
+        <div class="age-number">18</div>
+
+        <p>
+            18 years of smiles, laughter,
+            craziness and beautiful memories.
+        </p>
+
+    </section>
+
+
+    <!-- MEMORY TIMELINE -->
+    <section class="timeline-section" id="timeline">
+
+        <div class="section-heading">
+            <span>♡ A little trip down memory lane ♡</span>
+            <h1>Our Little Memories 📸</h1>
+            <p>Every picture has a story of its own.</p>
+        </div>
+
+        <div class="timeline">
+
+            <div class="memory left">
+                <div class="content">
+                    <span class="tape">♡</span>
+
+                    <img src="images/memory1.webp.jpg"
+                         alt="Little Chhoti"
+                         class="gallery-image">
+
+                    <h2>Our Little Star 🧸</h2>
+
+                    <p>
+                        Look how little you were!
+                        From those tiny smiles to the person
+                        you are today, every stage is special.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="memory right">
+                <div class="content">
+                    <span class="tape">♡</span>
+
+                    <img src="images/memory2.webp.jpeg"
+                         alt="Chhoti posing"
+                         class="gallery-image">
+
+                    <h2>Always a Little Drama Queen 🎀</h2>
+
+                    <p>
+                        The poses, the expressions and
+                        that adorable confidence!
+                        Some things never change.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="memory left">
+                <div class="content">
+                    <span class="tape">♡</span>
+
+                    <img src="images/memory3.webp.jpeg"
+                         alt="Sisters together"
+                         class="gallery-image">
+
+                    <h2>Partners in Craziness 🐰</h2>
+
+                    <p>
+                        Matching silly filters and endless laughter.
+                        Normal pictures? Not our thing!
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="memory right">
+                <div class="content">
+                    <span class="tape">♡</span>
+
+                    <img src="images/memory4.webp.jpeg"
+                         alt="Chhoti in pink dress"
+                         class="gallery-image">
+
+                    <h2>Pretty Little Princess 🌷</h2>
+
+                    <p>
+                        A little pink, a little sparkle
+                        and a whole lot of charm.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="memory left">
+                <div class="content">
+                    <span class="tape">♡</span>
+
+                    <img src="images/memory5.webp.jpeg"
+                         alt="Didi and Chhoti"
+                         class="gallery-image">
+
+                    <h2>Then & Now 💕</h2>
+
+                    <p>
+                        Two sisters, two different looks,
+                        and a lifetime of memories.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="memory right">
+                <div class="content">
+                    <span class="tape">♡</span>
+
+                    <img src="images/memory6.webp.jpeg"
+                         alt="Sisters under fairy lights"
+                         class="gallery-image">
+
+                    <h2>My Favourite Kind of Moments ✨</h2>
+
+                    <p>
+                        Some pictures capture more than just
+                        a moment. They capture happiness.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="memory left">
+                <div class="content">
+                    <span class="tape">♡</span>
+
+                    <img src="images/memory7.webp.jpg"
+                         alt="Chhoti smiling"
+                         class="gallery-image">
+
+                    <h2>And Here You Are Today 💗</h2>
+
+                    <p>
+                        Eighteen years of beautiful memories
+                        and a whole new chapter waiting for you.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="gallery-hint">
+            ✨ Tap any picture to see it closer ✨
+        </p>
+
+    </section>
+
+
+    <!-- PHOTO LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+
+        <button class="lightbox-close"
+                id="closeLightbox"
+                type="button"
+                aria-label="Close image">
+            &times;
+        </button>
+
+        <button class="lightbox-nav prev"
+                id="prevImage"
+                type="button"
+                aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <img src="" alt="Memory preview" id="lightboxImage">
+
+        <button class="lightbox-nav next"
+                id="nextImage"
+                type="button"
+                aria-label="Next image">
+            &#10095;
+        </button>
+
+        <p id="imageCounter"></p>
+
+    </div>
+
+
+    <!-- REASONS SECTION -->
+    <section class="reasons" id="reasons">
+
+        <div class="section-heading">
+            <span>18 little things ♡</span>
+            <h1>18 Reasons Why You're Special 💗</h1>
+        </div>
+
+        <div id="reasonsContainer">
+            <!-- 18 reasons generated by JavaScript -->
+        </div>
+
+    </section>
+
+
+    <!-- LETTER SECTION -->
+    <section class="letter-section" id="letter">
+
+        <div class="section-heading">
+            <span>A little something from Didi ♡</span>
+            <h1>A Letter For You 💌</h1>
+        </div>
+
+
+        <!-- CLOSED ENVELOPE -->
+        <div class="envelope-wrapper" id="envelopeWrapper">
+
+            <p class="envelope-hint">
+                Someone has written something for you...
+            </p>
+
+            <button class="envelope"
+                    id="openEnvelope"
+                    type="button"
+                    aria-label="Open your birthday letter">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-preview">
+                    <span>For Chhoti ♡</span>
+                    <small>With lots of love</small>
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-seal">♡</div>
+
+            </button>
+
+            <p class="click-hint">
+                Click to open your letter ✨
+            </p>
+
+        </div>
+
+
+        <!-- PERSONAL LETTER -->
+        <div class="letter" id="personalLetter" hidden>
+
+            <div class="letter-container">
+
+                <div class="letter-icon">💌</div>
+
+                <span class="letter-date">A little note for you</span>
+
+                <h1>Kuch Baatein Jo Tumse Kehni Thi...</h1>
+
+                <h2>Hey Chhoti! 🥹❤️</h2>
+
+                <p>
+                    Pata hai, kabhi-kabhi sochti hoon ki hum dono
+                    kitne ajeeb hain. Kabhi bina kisi baat ke
+                    ladne lagte hain, kabhi ek dusre ko irritate
+                    karne ka koi mauka nahi chhodte, aur kabhi
+                    aise baatein karte hain jaise duniya mein
+                    humare alawa koi hai hi nahi. 😂
+                </p>
+
+                <p>
+                    Humari fights bhi alag level ki hoti hain
+                    aur pyaar bhi. Kabhi tum mujhe pareshan
+                    karti ho, kabhi main tumhe, kabhi ek dusre
+                    ki baaton par gussa aata hai aur kabhi
+                    ek dusre ke bina rehna mushkil lagta hai.
+                </p>
+
+                <p>
+                    Lekin sach bataun? Mujhe humara ye sab
+                    bahut achha lagta hai. Ye chhoti-chhoti
+                    nok-jhok, hasi-mazaak, ek dusre ko chidhana
+                    aur phir kuch der baad sab bhool jaana...
+                    I wouldn't trade these moments for anything. ❤️
+                </p>
+
+                <p>
+                    Aur dekho, aaj tum 18 ki ho gayi!
+                    Matlab officially bade hone ki category
+                    mein aa gayi ho. 😂 Lekin mere liye tum
+                    wahi ho jo kabhi chhoti-chhoti baaton par
+                    mujhse ladti h aur apni har baat manwana
+                    chahti h.
+                </p>
+
+                <p>
+                    Kabhi-kabhi main tumhe daant deti hoon,
+                    tumhari khinchai karti hoon aur shayad
+                    har baar express bhi nahi kar paati,
+                    but I hope tum jaanti ho ki tum mere liye
+                    kitni important ho.
+                </p>
+
+                <p>
+                    Main bas chahti hoon ki tum life mein
+                    jo bhi karo, dil se karo. Apne dreams
+                    poore karo, khoob aage badho, naye
+                    experiences lo, galtiyan karo, unse seekho
+                    aur sabse important, khud ko kabhi kisi
+                    se kam mat samajhna.
+                </p>
+
+                <p>
+                    Aur haan, life mein chahe kuch bhi ho,
+                    humari ye bonding kabhi change mat hone dena.
+                    Bade ho jaane ka matlab ye nahi ki humari
+                    silly fights aur bakwaas conversations
+                    band ho jaayengi. 😂
+                </p>
+
+                <p>
+                    Bas hamesha aise hi rehna — thodi pagal,
+                    thodi dramatic, thodi annoying aur bahut
+                    saari pyaari!
+                </p>
+
+                <p>
+                    Or hn hamesha yaad rakhna koi ho ya na ho
+                    tumhari didi tumhare liye hamesha h or
+                    rahegi chahe tum kitni bhi bdi ho jaye
+                </p>
+
+                <p>
+                    I hope tumhari life mein itni khushiyan
+                    aayein ki tumhe kabhi kisi cheez ki kami
+                    mehsoos na ho.
+                </p>
+
+                <h2 class="birthday-wish">
+                    Happy 18th Birthday, Chhoti! 🎂💗
+                </h2>
+
+                <p class="last-message">
+                    Aur haan, abhi toh bahut kuch baaki hai.
+                    Abhi toh tumhe aur pareshan karna hai,
+                    saath mein hasna hai aur dher saari baatein
+                    karni hain. Toh bas aise hi rehna, bilkul
+                    jaisi ho. Love you! 🥹💗
+                </p>
+
+                <h3>Lots of love,</h3>
+                <h2>Your Didi 💌</h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENDING SECTION -->
+    <section class="ending" id="ending">
+
+        <div class="ending-sticker">Made with love ♡</div>
+
+        <h1>Once Again, Happy 18th Birthday! 🎂</h1>
+
+        <p>
+            May your 18th year be filled with
+            beautiful beginnings, endless happiness
+            and dreams coming true.
+
+            Keep smiling, Chhoti! 💗
+        </p>
+
+
+        <!-- INTERACTIVE CAKE -->
+        <div class="cake-wrapper">
+
+            <h2>Make a Birthday Wish! 🎀</h2>
+
+            <div class="cake" id="birthdayCake">
+
+                <div class="candles">
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                    </div>
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                    </div>
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                    </div>
+
+                </div>
+
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <button id="blowCandlesBtn" type="button">
+                Blow the Candles! 🕯️
+            </button>
+
+            <p id="wishMessage" aria-live="polite">
+                Close your eyes and make a wish! 💗
+            </p>
+
+        </div>
+
+
+        <button id="confettiBtn" type="button">
+            Make a Wish! ✨
+        </button>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
